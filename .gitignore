@@ -15,3 +15,5 @@ Thumbs.db
 kit/
 starter/
 *.pdf
+# Local assessment data
+data/
