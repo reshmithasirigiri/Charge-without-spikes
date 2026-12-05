@@ -30,8 +30,8 @@ history["date"] = pd.to_datetime(history["date"])
 upcoming["date"] = pd.to_datetime(upcoming["date"])
 
 # Extract weekday
-history["weekday"] = history["date"].dt.dayofweek
-upcoming["weekday"] = upcoming["date"].dt.dayofweek
+history["weekday"] = history["date"].dt.day_of_week
+upcoming["weekday"] = upcoming["date"].dt.day_of_week
 
 # Sort historical readings chronologically
 history = history.sort_values("date")
